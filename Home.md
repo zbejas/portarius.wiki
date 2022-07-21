@@ -1,5 +1,6 @@
 Welcome to the portarius wiki!
 
-Here I'll add more data soon enough, but for now I'll just put my
-[privacy policy](https://github.com/zbejas/portarius/files/9159539/privacy_policy.md) here.
+Here you will find more information about Portarius when this app will be closer to release.
+
+For now, you can read the privacy policy.
  
