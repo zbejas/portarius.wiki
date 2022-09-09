@@ -1,4 +1,3 @@
-## FAQ
 **Question:** Does portarius store any data?
 
 **Answer:** Portarius saves your login information locally. This information is also encrypted, so nothing besides portarius can access your login data.
