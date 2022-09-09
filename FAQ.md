@@ -19,3 +19,13 @@ You can [check out the issues page](https://github.com/zbejas/portarius/issues) 
 ##
 ### I have an idea...
 Why don't you [add a feature request here](https://github.com/zbejas/portarius/issues)?
+
+##
+### When will you support iOS?
+When I'm not too poor to afford 100$/year to join the Apple Developer program.
+Also when I am able to build a `.ipa` file like an average person, without needing OSX.
+
+##
+### Does the web version work?
+Idk, probably. I kept getting XMLHttpRequest errors, but that is CORS related. You can try it out and report back.
+
