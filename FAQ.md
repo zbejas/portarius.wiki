@@ -1,3 +1,7 @@
+### Portarius won't start or the screen is black
+Try clearing the app storage. This problem comes from encrypted storage. I will find a fix soon.
+
+##
 ### Does portarius store any data?
 Portarius saves your login information locally. This information is also encrypted, so nothing besides portarius can access your login data.
 
