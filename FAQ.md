@@ -28,7 +28,6 @@ Why don't you [add a feature request here](https://github.com/zbejas/portarius/i
 ##
 ### When will you support iOS?
 When I'm not too poor to afford 100$/year to join the Apple Developer program.
-Also when I am able to build a `.ipa` file like an average person, without needing OSX.
 
 ##
 ### Does the web version work?
