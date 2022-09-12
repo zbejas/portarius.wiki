@@ -8,7 +8,8 @@ Portarius saves your login information locally. This information is also encrypt
 ##
 ### What else will portarius support in the future?
 I am mainly using this to monitor my services, but in future updates expect:
-* new [token login system](https://docs.portainer.io/api/access)
+* new [token login system](https://docs.portainer.io/api/access) option in Auth screen
+* adding translation options
 * adding new stacks/containers
 * improving logs
 
