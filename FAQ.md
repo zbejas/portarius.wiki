@@ -4,9 +4,9 @@
 Portarius saves your login information locally. This information is also encrypted, so nothing besides portarius can access your login data.
 
 ## 
-### My data was reset after update.
+### My data was reset after the recent update.
 
-With portarius 2.0.0 I intruduced alot of changes. The app was basically built from the ground up again. I am sorry for that incovenience.
+I am sorry for the inconvenience. With portarius 2.0.0 I introduced a lot of changes. The app was basically built from the ground up again.
 
 ## 
 ### When is the next update coming out?
