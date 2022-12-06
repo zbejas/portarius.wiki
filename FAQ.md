@@ -1,12 +1,12 @@
 ## 
-### Does portarius store any data?
+### Does Portarius store any data?
 
-Portarius saves your login information locally. This information is also encrypted, so nothing besides portarius can access your login data.
+Portarius saves your login information locally. This information is also encrypted, so nothing besides Portarius can access your login data.
 
 ## 
 ### My data was reset after the recent update.
 
-I am sorry for the inconvenience. With portarius 2.0.0 I introduced a lot of changes. The app was basically built from the ground up again.
+I am sorry for the inconvenience. With Portarius 2.0.0 I introduced a lot of changes. The app was basically built from the ground up again.
 
 ## 
 ### When is the next update coming out?
